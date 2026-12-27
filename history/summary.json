@@ -10,11 +10,11 @@
     "uptimeWeek": "94.05%",
     "uptimeMonth": "98.63%",
     "uptimeYear": "99.66%",
-    "time": 1698,
-    "timeDay": 2494,
-    "timeWeek": 2247,
-    "timeMonth": 1899,
-    "timeYear": 1698,
+    "time": 1701,
+    "timeDay": 2398,
+    "timeWeek": 2255,
+    "timeMonth": 1912,
+    "timeYear": 1701,
     "dailyMinutesDown": {
       "2026-02-10": 25,
       "2026-02-12": 24,
@@ -42,15 +42,15 @@
     "url": "https://app.yunle.fun",
     "icon": "https://icons.duckduckgo.com/ip3/app.yunle.fun.ico",
     "slug": "yun-le-fun-app",
-    "status": "up",
-    "uptime": "74.85%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "74.87%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "95.97%",
     "uptimeMonth": "99.07%",
-    "uptimeYear": "89.15%",
+    "uptimeYear": "89.38%",
     "time": 1298,
     "timeDay": 975,
-    "timeWeek": 972,
+    "timeWeek": 996,
     "timeMonth": 1186,
     "timeYear": 1298,
     "dailyMinutesDown": {
@@ -85,7 +85,6 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
       "2026-01-31": 833,
       "2026-01-30": 1440,
       "2026-01-29": 1440,
@@ -116,7 +115,8 @@
       "2026-11-08": 196,
       "2026-11-20": 365,
       "2026-12-22": 51,
-      "2026-12-21": 356
+      "2026-12-21": 356,
+      "2026-12-27": 0
     }
   }
 ]
